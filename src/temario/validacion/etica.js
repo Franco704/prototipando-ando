@@ -70,6 +70,18 @@ export default [
       ])}
       ${note('La presentación del grupo LUMEN se titula “Reciclar tecnología sin perder confianza” y recorre el problema, la hipótesis del TP 1, el benchmarking, las entrevistas y la persona validada. Un buen título dice la conclusión, no solo el tema.', 'tip')}
 
+      <h2>Lo que marcó la cátedra en la devolución de los TP 1 y 2</h2>
+      <p>Al empezar la Clase 5, la docente hizo una devolución general de las defensas. Es la mejor lista de control para la próxima:</p>
+      ${table(['En la forma', 'En el contenido', 'Para destacar'], [[
+        '<ul><li><strong>Cumplir el tiempo límite</strong>: la mayoría no lo cumplió.</li><li>Ajustar la presentación a lo solicitado.</li><li>Cuidar el diseño de la presentación.</li><li>Participación equitativa de todos los integrantes.</li></ul>',
+        '<ul><li>Trabajar en el entendimiento del problema.</li><li><strong>No hablar de la solución</strong> cuando no se pide: ajustarse a lo solicitado.</li></ul>',
+        '<ul><li>Hacer hincapié en las <strong>entrevistas</strong>.</li><li>El nivel de <strong>empatía</strong>: un aspecto muy importante del trabajo.</li></ul>',
+      ]])}
+      ${note('“Ajustarse al tiempo y a lo que se pide también es parte del trabajo.”', 'exam')}
+
+      <h2>Evaluar entre pares</h2>
+      <p>En la Clase 3 cada grupo evaluó el TP 1 de otro con la rúbrica: marcar <strong>Destacado, Logrado o A reforzar</strong> en cada uno de los cinco criterios y escribir un comentario breve en cada uno, que es <strong>la parte más importante</strong>, más que la casilla. Hacerlo con el propio trabajo antes de entregar es la mejor revisión.</p>
+
       <h2>La defensa</h2>
       <p>Después del pitch llegan las preguntas, y suelen ir a las decisiones: ¿por qué esa idea y no otra? ¿Cómo saben que el problema es real? ¿Qué cambió después de las entrevistas? ¿Qué hipótesis valida el MVP? ¿Qué harían distinto? Las <a href="#/parciales">defensas modelo</a> de esta guía tienen preguntas así para cada TP.</p>
       ${flow('Repasar las decisiones de cada TP y su justificación.', 'Tener a mano la evidencia: frases, tablas, capturas.', 'Reconocer los límites (muestra por conveniencia, pocas entrevistas) sin esconderlos.', 'Ensayar con reloj.', 'Repartir quién responde cada tema.')}
@@ -78,6 +90,7 @@ export default [
       { q: 'En el pitch, cada decisión de diseño se respalda con…', o: ['la evidencia de la investigación y de las pruebas', 'la opinión del equipo', 'lo que hace la competencia', 'la estética de la interfaz'], a: 0, e: 'Es lo que lo diferencia de una presentación de ventas.' },
       { q: '¿Quién es el héroe de la historia del pitch?', o: ['La persona usuaria', 'El equipo', 'El producto', 'El docente'], a: 0, e: 'Como en el storytelling de la Unidad 5.' },
       { q: 'Si el test mostró que una parte de la solución no funcionaba, en el pitch conviene…', o: ['contarlo y mostrar qué se cambió o qué se haría', 'ocultarlo', 'culpar a los usuarios', 'no mostrar el test'], a: 0, e: 'Iterar con evidencia es parte del proceso.' },
+      { q: 'Según la devolución de la cátedra sobre los TP 1 y 2, ¿qué error cometió la mayoría de los grupos?', o: ['No cumplir el tiempo límite de la presentación', 'No usar Figma', 'Entrevistar demasiadas personas', 'No mostrar la solución'], a: 0, e: 'Y además pidió no hablar de la solución cuando no se pedía.' },
       { q: 'Un buen título de presentación…', o: ['dice la conclusión, como “Reciclar tecnología sin perder confianza”', 'solo nombra la materia', 'es el nombre de la app', 'es una pregunta genérica'], a: 0, e: 'Orienta al público desde el principio.' },
     ],
   },

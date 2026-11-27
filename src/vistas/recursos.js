@@ -17,6 +17,7 @@ export function vistaParciales(main) {
       <h1>Defensas modelo</h1>
       <p class="tldr">La materia <strong>no tiene parciales</strong>: se aprueba con los 5 TP y el Proyecto Integrador (aprobación directa con los 5 TP aprobados y el proyecto con más de 7), y cada entrega se defiende. Estas son ${EXAMENES.length} defensas con las preguntas típicas de un coloquio, respondidas con el caso LUMEN y la teoría.</p>
       <div class="nota"><p>Contestá en voz alta, como en la defensa, antes de abrir la respuesta. Las preguntas de aplicación (P) son sobre tu propio proyecto: respondelas con tu caso.</p></div>
+      <div class="nota exam"><p>Antes de defender, repasá <a href="#/pitch">lo que marcó la cátedra en la devolución de los TP 1 y 2</a>: cumplir el tiempo, ajustarse a lo pedido sin hablar de la solución, participación equitativa y mucho foco en las entrevistas y la empatía.</p></div>
       ${saltos('px', PARCIALES)}
       ${PARCIALES.map((u) => `<section data-u="${u.id}" id="px-${u.id}">${titulo(u)}
         <p class="acciones"><a class="btn sm" href="#/simulacro/${u.id}">Simulacro de la ${u.title}</a></p>

@@ -66,7 +66,7 @@ export default [
     id: 'usabilidad-e-interaccion',
     module: 'm1',
     title: 'Morville, usabilidad, interacción y DCU',
-    keywords: 'Peter Morville panal 7 factores útil usable deseable ubicable accesible creíble valioso Jakob Nielsen usabilidad facilidad de aprendizaje eficiencia recordación errores satisfacción modelos mentales mapeo encontrabilidad feedback Apple Maps DCU diseño centrado en el usuario análisis diseño validación contexto de uso experiencias diseñadas accidentales Heinz errores comunes',
+    keywords: 'diseño emocional Norman visceral conductual reflexivo Peter Morville panal 7 factores útil usable deseable ubicable accesible creíble valioso Jakob Nielsen usabilidad facilidad de aprendizaje eficiencia recordación errores satisfacción modelos mentales mapeo encontrabilidad feedback Apple Maps DCU diseño centrado en el usuario análisis diseño validación contexto de uso experiencias diseñadas accidentales Heinz errores comunes',
     tldr: 'Peter Morville describe <mark>siete facetas</mark> de una buena experiencia: <strong>útil, usable, deseable, ubicable, accesible, creíble y valiosa</strong>. La usabilidad, para Jakob Nielsen, tiene cinco componentes: <strong>aprendizaje, eficiencia, recordación, errores y satisfacción</strong>. El diseño de interacción trabaja con los <strong>modelos mentales</strong>, el <strong>mapeo</strong> y el <strong>feedback</strong>. El <strong>DCU</strong> responde quién usará el sistema y qué tareas hará, en tres fases: análisis, diseño y validación.',
     goals: ['Enumerar y explicar los 7 factores de Morville.', 'Definir usabilidad y sus 5 componentes según Nielsen.', 'Explicar modelos mentales, mapeo, encontrabilidad y feedback.', 'Describir las fases y la planificación del DCU.', 'Distinguir experiencias diseñadas y accidentales, y los errores comunes.'],
     body: `
@@ -109,6 +109,15 @@ export default [
       ${flow('Especificar el contexto de uso.', 'Especificar los requisitos.', 'Producir soluciones de diseño.', 'Evaluar (y volver a empezar si hace falta).')}
       ${note('La planificación en cuatro pasos es la de la norma <strong>ISO 9241-210</strong> (diseño centrado en las personas).', 'tip')}
 
+      <h2>Diseño emocional</h2>
+      <p>El programa de la Unidad 1 incluye el <strong>diseño emocional</strong>: no alcanza con que algo funcione, también importa lo que hace sentir. Don Norman (<em>Emotional Design</em>, 2004) distingue tres niveles en que un producto nos afecta:</p>
+      ${table(['Nivel', 'Qué responde', 'Ejemplo'], [
+        ['<strong>Visceral</strong>', 'La primera impresión, inmediata: la apariencia, los colores, la forma.', '“¡Qué linda app!” antes de usarla.'],
+        ['<strong>Conductual</strong>', 'La experiencia de uso: si funciona, si es eficiente, si da control. Es el terreno de la usabilidad.', 'Pagar en dos toques sin errores.'],
+        ['<strong>Reflexivo</strong>', 'Lo que significa después: la imagen de uno mismo, el recuerdo, el orgullo o la culpa.', '“Reciclé mis celulares y tengo la constancia: hice lo correcto.”'],
+      ])}
+      ${note('Los tres niveles se conectan con lo que viene en la materia: el <strong>insight</strong> de un POV suele ser reflexivo (culpa, miedo, confianza); el test de usabilidad mide lo conductual; el SUS y las entrevistas capturan lo que la persona siente. Norman lo resume en que <strong>lo atractivo funciona mejor</strong>: las personas toleran mejor los pequeños problemas de un producto que les gusta.', 'tip')}
+
       <h2>Experiencias diseñadas y accidentales</h2>
       ${table(['Diseñadas', 'Accidentales'], [['El equipo investiga y considera emociones y necesidades en todo el proceso: buena usabilidad y navegación intuitiva. Ejemplo: una app bancaria simple con funciones de seguridad que dan tranquilidad.', 'Surgen cuando no se tiene en cuenta al usuario: puede ser atractivo pero incómodo. Ejemplo: un e-commerce lindo con menús confusos y una búsqueda que no funciona.']])}
       <p>El envase de ketchup <strong>Heinz</strong> invertido es una experiencia diseñada: por gravedad, el ketchup siempre está disponible en la boca del envase.</p>
@@ -125,6 +134,7 @@ export default [
       { q: 'El mapeo es…', o: ['la relación entre los controles y los efectos que producen', 'el mapa de sitio del producto', 'el journey map', 'la respuesta del sistema a una acción'], a: 0, e: 'La respuesta inmediata es el feedback.' },
       { q: 'El DCU responde dos preguntas clave:', o: ['¿quién usará el sistema? y ¿qué tareas hará con él?', '¿cuánto cuesta? y ¿cuándo se entrega?', '¿qué tecnología usar? y ¿qué base de datos?', '¿qué colores? y ¿qué tipografía?'], a: 0, e: 'El usuario y sus tareas en el centro.' },
       { q: 'Un sitio de compras atractivo con menús confusos es un ejemplo de experiencia…', o: ['accidental', 'diseñada', 'deseable', 'accesible'], a: 0, e: 'Surge cuando no se tiene en cuenta al usuario.' },
+      { q: 'Según Norman, el recuerdo y el significado que deja un producto (“hice lo correcto”) corresponden al nivel…', o: ['reflexivo', 'visceral', 'conductual', 'funcional'], a: 0, e: 'Visceral: primera impresión; conductual: el uso; reflexivo: lo que significa después.' },
       { q: '¿Cuál es un error común que hace fracasar la UX?', o: ['Diseñar para uno mismo', 'Hablar con los usuarios', 'Definir el problema antes de resolverlo', 'Considerar el soporte y la posventa'], a: 0, e: 'Basarse en la experiencia propia en lugar de una perspectiva objetiva.' },
     ],
   },

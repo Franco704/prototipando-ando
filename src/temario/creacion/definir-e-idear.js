@@ -1,5 +1,5 @@
 /* Unidad 5: definir, idear y el MVP. Material de lectura de la Clase 5, actividades 1 y 2 y TP 3 del grupo LUMEN. */
-import { note, def, table, lab, flow, terms } from '../../interfaz/moleculas/redaccion.js';
+import { note, def, table, lab, flow, terms, fig } from '../../interfaz/moleculas/redaccion.js';
 
 export default [
   {
@@ -29,6 +29,18 @@ export default [
       ])}
       ${note('Los tres actos aparecen con dos significados. En el storytelling del producto: primer contacto, uso continuo y abandono o renovación. En el POV: presentación del usuario, conflicto y solución ideal. Son dos lecturas de la misma estructura.', 'warn')}
       ${lab(0)}
+      <h3>Generar el storyboard con IA: el ejemplo de la cátedra</h3>
+      <p>Para la actividad de la Clase 5, la cátedra compartió un prompt de ejemplo que convierte el POV de Martín (Unidad 2) en un storyboard de ocho viñetas. Lo que lo hace funcionar es su estructura:</p>
+      ${table(['Parte del prompt', 'En el ejemplo'], [
+        ['Formato y estilo', '8 viñetas, ilustración digital limpia, colores cálidos, tono emocional cercano, horizontal 16:9.'],
+        ['Personajes con rasgos fijos', 'Martín (unos 40 años, camisa clara, campera de montaña, valija), Chiqui (pelaje claro), Baco (pelaje oscuro) y la cuidadora. “Mantener consistencia visual en todas las viñetas.”'],
+        ['Ambientación', 'Bariloche (lago, montañas, living luminoso) y Buenos Aires (oficina, ciudad).'],
+        ['Una viñeta por momento, con el plano', 'De “plano general: prepara la valija mientras los perros lo miran” a “plano final: los perros corren a recibirlo”.'],
+        ['La emoción al pie de cada viñeta', 'Culpa, esperanza, confianza, alivio: el recorrido emocional del héroe.'],
+        ['Restricciones', 'Sin logos ni marcas reales.'],
+      ])}
+      ${fig('<img src="img/storyboard-martin.webp" width="1400" height="788" loading="lazy" alt="Storyboard de ocho viñetas: Martín prepara la valija en Bariloche y se siente culpable; mira a Chiqui y Baco con culpa y amor; busca un cuidador en la app y ve perfiles con identidad verificada; carga la rutina de los perros; conoce a la cuidadora y siente confianza; en la oficina de Buenos Aires mira el celular y sonríe; recibe la notificación “Paseo completado, comieron todo”; vuelve a Bariloche y los perros corren a recibirlo, con alivio y felicidad.">', 'El storyboard que generó ese prompt (ejemplo compartido por la cátedra). Se entiende quién es Martín, qué problema tiene y cómo se siente, sin explicarlo.')}
+      ${note('Este storyboard <strong>sí</strong> integra la solución (la app aparece en las viñetas 3, 4 y 7): la actividad lo recomendaba. Es el storyboard del <strong>estado futuro</strong>. El del TP 3 del grupo LUMEN, en cambio, cuenta el <strong>estado actual</strong>, sin la solución. Los dos son válidos; lo importante es saber cuál se está contando.', 'tip')}
       <h3>¿Funciona el storyboard?</h3>
       <p>En la actividad de la Clase 5, cada grupo genera un storyboard de 6 a 8 escenas (se puede usar IA: ChatGPT, OpenArt, Storyboarder.ai) y lo entrega a otro grupo <strong>sin explicarlo</strong>. Si el otro grupo identifica <strong>quién es la persona, qué problema tiene y cómo se siente</strong>, funciona; si no, hay que ajustar el storyboard o el POV.</p>`,
     labs: [{
@@ -49,6 +61,7 @@ export default [
       { q: 'Definir es un proceso…', o: ['convergente', 'divergente', 'aleatorio', 'opcional'], a: 0, e: 'Destila los datos en un problema concreto.' },
       { q: 'En el storytelling del POV, el héroe es…', o: ['la user persona', 'el producto', 'el equipo de diseño', 'el negocio'], a: 0, e: 'El producto le facilita el camino al héroe.' },
       { q: 'Un storyboard cumple su función cuando…', o: ['otra persona entiende quién es el usuario, qué problema tiene y cómo se siente sin que se lo expliquen', 'está muy bien dibujado', 'tiene más de 20 escenas', 'muestra la solución en la primera escena'], a: 0, e: 'Es la prueba de la actividad de la Clase 5.' },
+      { q: 'En el prompt de storyboard de la cátedra, ¿por qué se describen los rasgos de cada personaje?', o: ['Para que la IA mantenga la consistencia visual en todas las viñetas', 'Para que el storyboard sea más largo', 'Porque lo exige la herramienta', 'Para reemplazar el POV'], a: 0, e: '“Mantener consistencia visual en todas las viñetas”: si Martín cambia de cara en cada escena, la historia no se entiende.' },
       { q: 'En el ciclo de uso del producto, el desenlace es…', o: ['el abandono o la renovación de la relación con el producto', 'el primer contacto', 'el uso continuo', 'el conflicto'], a: 0, e: 'Inicio: primer contacto; nudo: uso continuo.' },
     ],
   },
@@ -104,8 +117,18 @@ export default [
       ${note('Entre un producto cargado de funciones secundarias y uno simple centrado en el problema principal, <strong>el MVP es el segundo</strong>. Y en el esquema del auto: la fila que va de patineta a auto, donde cada versión ya permite moverse y aprender, es la lógica del MVP.', 'exam')}
 
       <h2>Cómo empezaron los grandes</h2>
-      ${table(['Empresa', 'Su primera versión'], [['Airbnb', 'Un sitio simple para alquilar colchones inflables con desayuno en su departamento, a quienes iban a una conferencia en San Francisco.'], ['Instagram', 'Empezó como Burbn (check-ins y fotos); vieron que compartir fotos era lo más usado y se quedaron solo con eso.'], ['Twitter', '“Twttr”: mensajes de 140 caracteres a un grupo limitado.'], ['Dropbox', 'Un video que mostraba el concepto, antes de tener el producto, para medir el interés.'], ['Facebook', '“Thefacebook”, solo para estudiantes de Harvard.'], ['WhatsApp e iPhone', 'Foco en lo imprescindible, empezar pequeño y lanzar rápido para aprender.']])}
-      <p>Dropbox no probaba la tecnología con su video: probaba la hipótesis de que la gente <strong>quería</strong> ese servicio.</p>
+      <p>La Actividad 2 de la Clase 5 propone elegir un caso, estudiarlo y analizar qué características de un MVP tuvo su primera versión:</p>
+      ${table(['Caso', 'Su primera versión', 'Qué aprendieron'], [
+        ['<strong>WhatsApp</strong> (2009)', 'Una app para iPhone que mostraba en la lista de contactos si cada persona estaba en el trabajo o en una llamada. Fallaba seguido: Jan Koum pensó en abandonar.', 'Con las notificaciones push, los usuarios empezaron a usar el estado para mandarse mensajes. La versión 2.0 sumó la mensajería y llegó a unos 250.000 usuarios activos.'],
+        ['<strong>iPhone</strong> (2007)', 'Dos modelos (4 GB a USD 499 y 8 GB a USD 599), solo con contrato de AT&T, y aplicaciones de terceros como aplicaciones web en Safari.', 'Filas el día del lanzamiento: los early adopters. En septiembre bajaron el modelo de 8 GB a USD 399.'],
+        ['<strong>Dropbox</strong> (2007-2008)', 'Un <strong>video</strong> en Digg que mostraba el producto en pantalla, con chistes internos para ese público. La publicidad paga les costaba entre USD 500 y 1.000 por usuario.', 'La lista de espera de la beta pasó de 5.000 a 75.000 personas en un día. Drew Houston llamó “producto mínimo viable” a sumar funciones a medida que estaban listas.'],
+        ['<strong>Airbnb</strong> (2007-2008)', 'Colchones inflables en su living de San Francisco durante una conferencia sin hoteles; después, el sitio Airbedandbreakfast.com.', 'En marzo de 2009 tenían 10.000 usuarios y 2.500 alojamientos, y acortaron el nombre.'],
+        ['<strong>Instagram</strong> (2010)', 'Burbn, una app de check-ins con fotos.', 'Los check-ins se parecían a Foursquare y lo que la gente usaba era compartir fotos: <strong>pivotaron</strong>. Cerca de un millón de usuarios en dos meses.'],
+        ['<strong>Twitter</strong> (2006)', 'Twttr, un prototipo interno de Odeo: mensajes por SMS a un grupo pequeño, limitados a 140 caracteres.', 'Lanzamiento público en julio de 2006.'],
+        ['<strong>Facebook</strong> (2004)', 'Thefacebook, basado en el directorio de fotos de estudiantes, solo para Harvard College.', 'Se abrió a otras universidades, al público general en 2006, y sumó el News Feed.'],
+      ])}
+      <p>Dropbox no probaba la tecnología con su video: probaba la hipótesis de que la gente <strong>quería</strong> ese servicio. WhatsApp e Instagram muestran la otra cara: el MVP reveló un uso que el equipo no había planeado, y lo siguieron.</p>
+      ${lab(1)}
 
       <h2>Los nueve pasos</h2>
       ${flow('Definir el problema a resolver.', 'Identificar al público objetivo (los early adopters).', 'Definir las funcionalidades esenciales: listar todas y separar imprescindibles, deseables y secundarias.', 'Agrupar tareas y funcionalidades por relevancia y perfil.', 'Desarrollar un prototipo básico.', 'Lanzar el MVP por los canales adecuados.', 'Obtener retroalimentación.', 'Analizar resultados y decidir: <strong>iterar</strong> (mejorar), <strong>pivotar</strong> (cambiar la propuesta o el enfoque) o <strong>escalar</strong> (crecer).', 'Planificar las versiones futuras.')}
@@ -125,10 +148,21 @@ export default [
         { t: 'Ranking de reciclaje por institución.', c: 2, e: 'No ataca las barreras principales.' },
         { t: 'Estadísticas de impacto ambiental.', c: 2, e: 'Interesante para versiones futuras.' },
       ],
+    }, {
+      type: 'clasificar', title: 'Analizá los casos: ¿qué tipo de MVP fue?', intro: 'Datos de la Actividad 2 de la Clase 5. Para cada primera versión, ¿qué la caracteriza mejor?', categorias: ['Un video o una demo del concepto', 'Una versión manual y mínima del servicio', 'Un pivote hacia lo que los usuarios ya usaban', 'Un público inicial acotado'],
+      items: [
+        { t: 'Dropbox publica en Digg un video del producto y la lista de espera pasa de 5.000 a 75.000 personas.', c: 0, e: 'Midió el interés antes de construir la versión completa.' },
+        { t: 'Airbnb alquila colchones inflables en su propio living durante una conferencia.', c: 1, e: 'El servicio funcionando a mano, sin plataforma.' },
+        { t: 'Instagram deja los check-ins de Burbn y se queda con compartir fotos.', c: 2, e: 'Siguió el uso real de sus primeros usuarios.' },
+        { t: 'WhatsApp nota que la gente usa el estado para mandarse mensajes y lanza la mensajería.', c: 2, e: 'El MVP reveló un uso no planeado.' },
+        { t: 'Thefacebook solo admite estudiantes de Harvard College.', c: 3, e: 'Validar con una comunidad chica antes de abrirse.' },
+        { t: 'Twttr se usa primero dentro de Odeo, entre los empleados.', c: 3, e: 'Un prototipo interno con un grupo pequeño.' },
+      ],
     }],
     quiz: [
       { q: 'Un MVP es…', o: ['la versión más simple con solo lo esencial para validar una hipótesis', 'el producto completo con todas las funciones', 'un prototipo en papel sin usuarios', 'la primera mitad del producto final'], a: 0, e: 'Cada versión ya resuelve la necesidad y permite aprender.' },
       { q: '¿A quién se dirige principalmente un MVP?', o: ['A los early adopters', 'A todos los usuarios del mercado', 'Solo al equipo interno', 'A los inversores'], a: 0, e: 'Toleran limitaciones y dan feedback valioso.' },
+      { q: '¿Qué le pasó a WhatsApp con su primera versión?', o: ['La gente usó el estado para mandarse mensajes y eso llevó a la mensajería de la versión 2.0', 'Fue un éxito inmediato tal como estaba pensada', 'Empezó solo en Harvard', 'Empezó como un video en Digg'], a: 0, e: 'El MVP reveló un uso que el equipo no había planeado.' },
       { q: '¿Qué hipótesis probaba Dropbox con su video?', o: ['Si la gente quería ese servicio, antes de construirlo', 'Si la tecnología funcionaba', 'Cuánto costaba el almacenamiento', 'Si el video se viralizaba'], a: 0, e: 'Medir interés sin construir el producto.' },
       { q: 'Si el MVP no cumple las expectativas, se puede…', o: ['pivotar: cambiar la propuesta de valor o el enfoque', 'escalar igual', 'agregar todas las funciones', 'no hacer nada'], a: 0, e: 'Iterar, pivotar o escalar.' },
       { q: '¿Qué hace medible una hipótesis de MVP?', o: ['Condición, población, plazo y un umbral de éxito', 'Que sea optimista', 'Que use la palabra “usuarios”', 'Que la apruebe el docente'], a: 0, e: 'Como el “6 de 10 en dos semanas” del caso LUMEN.' },

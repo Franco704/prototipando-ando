@@ -6,7 +6,7 @@ export default [
     id: 'design-thinking',
     module: 'm2',
     title: 'Design Thinking: las cinco etapas',
-    keywords: 'design thinking empatizar definir idear prototipar testear iterativo pensamiento divergente convergente entrevista cualitativa observación directa shadowing declaración de problema reajustada POV punto de vista usuario necesidad insight Martín Bariloche matriz de ideación impacto factibilidad originalidad innovación realizabilidad brainstorming',
+    keywords: 'brief design thinking empatizar definir idear prototipar testear iterativo pensamiento divergente convergente entrevista cualitativa observación directa shadowing declaración de problema reajustada POV punto de vista usuario necesidad insight Martín Bariloche matriz de ideación impacto factibilidad originalidad innovación realizabilidad brainstorming',
     tldr: 'Design Thinking es una metodología creativa y centrada en las personas con cinco etapas iterativas: <strong>empatizar, definir, idear, prototipar y testear</strong>. Alterna momentos <mark>divergentes</mark> (abrir: muchas opciones sin juzgar) y <mark>convergentes</mark> (cerrar: elegir con criterio). En Definir se escribe el <strong>POV</strong>: usuario, necesidad e insight. En Idear, la <strong>Matriz de Ideación</strong> puntúa impacto, factibilidad y originalidad, y cruza innovación con realizabilidad. Volver atrás no es fracasar: es como funciona.',
     goals: ['Explicar las cinco etapas y el tipo de pensamiento de cada una.', 'Aplicar la entrevista cualitativa y la observación directa.', 'Reformular una declaración de problema con su dimensión emocional o social.', 'Redactar un POV con usuario, necesidad e insight.', 'Priorizar ideas con la Matriz de Ideación.'],
     body: `
@@ -21,6 +21,11 @@ export default [
       ])}
       ${lab(0)}
       ${note('El proceso nunca es lineal: si el testeo revela que la definición del problema estaba incompleta, el equipo vuelve atrás. <strong>Iterar no es un fracaso: es el mecanismo por el cual la metodología funciona.</strong>', 'exam')}
+
+      <h2>Antes de empezar: el brief</h2>
+      <p>El programa de la Unidad 2 incluye el <strong>brief</strong>: el documento breve con el que arranca un proyecto de diseño y que alinea al equipo con quien lo encarga. No trae la solución: deja claro el punto de partida.</p>
+      ${table(['Parte del brief', 'Qué responde'], [['Contexto y objetivo', '¿Por qué existe el proyecto? ¿Qué se quiere lograr para el negocio y para las personas?'], ['Público', '¿Para quién? (la primera hipótesis, que la investigación va a confirmar o corregir)'], ['Alcance y restricciones', '¿Qué entra y qué no? Plazos, presupuesto, tecnología, normas.'], ['Entregables', '¿Qué se va a entregar en cada hito?'], ['Métricas de éxito', '¿Cómo vamos a saber que funcionó?']])}
+      ${note('El punto 1 del TP 1 funciona como un brief mínimo: categoría, problema, ¿qué problema resuelven? y ¿quién es el público?, todavía sin solución.', 'tip')}
 
       <h2>Empatizar</h2>
       <p>No es “tener buena onda” con el usuario: es abrir el panorama sin apoyarse en supuestos propios y descubrir necesidades que ni las personas pusieron en palabras.</p>
@@ -62,6 +67,7 @@ export default [
     ],
     quiz: [
       { q: '¿Cuál es el orden de las etapas del Design Thinking?', o: ['Empatizar, definir, idear, prototipar, testear', 'Definir, empatizar, idear, testear, prototipar', 'Idear, prototipar, testear, definir, empatizar', 'Empatizar, idear, definir, testear, prototipar'], a: 0, e: 'Y se vuelve atrás cuando aparece información nueva.' },
+      { q: 'Un brief de diseño…', o: ['define el punto de partida (objetivo, público, alcance, entregables, métricas) sin traer la solución', 'es el prototipo final', 'es el informe de las entrevistas', 'describe la interfaz pantalla por pantalla'], a: 0, e: 'Alinea al equipo antes de investigar.' },
       { q: 'El pensamiento convergente se usa sobre todo en…', o: ['Definir, Prototipar y Testear', 'Empatizar e Idear', 'solo en Idear', 'ninguna etapa'], a: 0, e: 'El divergente domina en Empatizar e Idear.' },
       { q: '¿Qué técnica consiste en observar a la persona en su entorno sin intervenir?', o: ['Shadowing (observación directa)', 'Entrevista cualitativa', 'Encuesta', 'Card sorting'], a: 0, e: 'Revela lo que hacen, que puede diferir de lo que dicen.' },
       { q: 'En un POV, el insight responde…', o: ['¿por qué? La razón profunda de la necesidad', '¿quién es el usuario?', '¿qué solución vamos a construir?', '¿cuánto cuesta?'], a: 0, e: 'Usuario, necesidad, insight.' },
